@@ -39,3 +39,14 @@ sistemas distintos.
 ## Acesso ao Sistema
 - Usuário: `admin`
 - Senha: `1234`
+
+## Estrutura do Projeto
+- `src/fisioManager` — classe principal e conexão com banco
+- `src/fisioManager/modelo` — classes de modelo (Paciente, Agendamento, etc.)
+- `src/fisioManager/telas` — telas do sistema em Java Swing
+
+## Banco de Dados
+- SGBD: MySQL
+- Nome do banco: `fisiomanager`
+- Tabelas: usuarios, pacientes, residencias, agendamentos, 
+  agendamentos_servicos, atendimentos, pagamentos, servicos
