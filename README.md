@@ -50,3 +50,9 @@ sistemas distintos.
 - Nome do banco: `fisiomanager`
 - Tabelas: usuarios, pacientes, residencias, agendamentos, 
   agendamentos_servicos, atendimentos, pagamentos, servicos
+
+## Melhorias Futuras
+- Adicionar backup automático a cada 12 horas
+- Implementar relatórios de pagamentos por período
+- Implementar controle de agendamentos duplicados no mesmo horário
+
