@@ -28,3 +28,14 @@ sistemas distintos.
 - Cadastro de serviços oferecidos
 - Cadastro de residências e clínicas atendidas
 - Dashboard com agendamentos do dia na tela principal
+
+## Como Executar
+- Ter o MySQL instalado e o banco `fisiomanager` criado
+- Ter o Java JDK instalado
+- Abrir o projeto no NetBeans
+- Adicionar o driver `mysql-connector-j` nas Libraries do projeto
+- Executar a classe `FisioManager.java`
+
+## Acesso ao Sistema
+- Usuário: `admin`
+- Senha: `1234`
